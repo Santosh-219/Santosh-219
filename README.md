@@ -1,16 +1,60 @@
-## Hi there 👋
+# Hi, I'm Santosh 👋
 
-<!--
-**Santosh-219/Santosh-219** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 📊 Aspiring Data Analyst
 
-Here are some ideas to get you started:
+I am a beginner Data Analyst passionate about turning data into meaningful insights.  
+Currently learning data analysis, visualization, and tools to solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Skills & Tools I'm Learning
+
+- 🐍 Python
+- 📊 Pandas & NumPy
+- 📈 Matplotlib & Seaborn
+- 🗄️ SQL
+- 📊 Excel
+- 📉 Power BI
+- 🧮 Statistics for Data Analysis
+
+---
+
+## 📚 Currently Learning
+
+- Data Cleaning
+- Exploratory Data Analysis (EDA)
+- Data Visualization
+- SQL Queries
+- Dashboard Creation
+- Business Insights from Data
+
+---
+
+## 🚀 Projects
+
+🔹 Coming soon...
+
+I will be building projects related to:
+- Sales Analysis
+- Customer Data Analysis
+- Business Dashboards
+- Data Visualization
+
+---
+
+## 🎯 Goals
+
+- Become a skilled Data Analyst
+- Build real-world projects
+- Improve problem-solving skills
+- Learn advanced analytics tools
+
+---
+
+## 📫 Connect With Me
+
+GitHub: [Your GitHub Profile Link]
+
+---
+
+⭐ Thanks for visiting my profile!
